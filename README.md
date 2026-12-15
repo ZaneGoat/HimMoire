@@ -60,4 +60,6 @@ cargo test
 - **GLSL 1.00** — fullscreen fragment shader
 - **rustup** — Rust toolchain installation
 - **Visual Studio Build Tools (C++ workload)** — native linker and libraries for Windows MSVC builds
+- **Windows SDK resource compiler (`rc.exe`)** — embeds the Windows app icon during the build
+- **Python 3 and Pillow** — optional regeneration of the app icon with `python tools/make_icon.py`
 - **Git and GitHub** — version control and repository hosting
